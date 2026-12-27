@@ -40,7 +40,7 @@ pub struct ServerConfig {
     pub enable_mdns: bool,
 }
 
-fn default_github_repo() -> String { "adambie/screenguard".to_string() }
+fn default_github_repo() -> String { "krizzo/screenguard".to_string() }
 fn default_listen_addr() -> String { "0.0.0.0".to_string() }
 fn default_listen_port() -> u16 { 8080 }
 fn default_db_path() -> String { DEFAULT_DB_PATH.to_string() }

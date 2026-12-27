@@ -19,7 +19,7 @@ use crate::enforcement::{evaluate_enforcement, execute_lock, handle_midnight};
 /// The installer run by a remote update (`update_agent`, from the Update button or
 /// auto-update). It replaces the agent and tray, and puts the previous agent back
 /// if the new one doesn't stay up.
-const UPDATE_SCRIPT_URL: &str = "https://github.com/adambie/screenguard/releases/latest/download/install.sh";
+const UPDATE_SCRIPT_URL: &str = "https://github.com/krizzo/screenguard/releases/latest/download/install.sh";
 use crate::app_usage::{AppTracker, TrackedUser, SCAN_INTERVAL as APP_SCAN_INTERVAL};
 use crate::users::{diff_users, home_dirs, scan_local_users, users_to_map};
 use crate::web_filter::WebFilter;
