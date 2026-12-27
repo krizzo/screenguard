@@ -8,9 +8,9 @@ RUN apk add --no-cache curl
 RUN set -e; \
     ARCH=$([ "$TARGETARCH" = "arm64" ] && echo "aarch64" || echo "x86_64"); \
     if [ "$VERSION" = "latest" ]; then \
-        URL="https://github.com/adambie/screenguard/releases/latest/download/screenguard-server-${ARCH}"; \
+        URL="https://github.com/krizzo/screenguard/releases/latest/download/screenguard-server-${ARCH}"; \
     else \
-        URL="https://github.com/adambie/screenguard/releases/download/${VERSION}/screenguard-server-${ARCH}"; \
+        URL="https://github.com/krizzo/screenguard/releases/download/${VERSION}/screenguard-server-${ARCH}"; \
     fi; \
     curl -fsSL "$URL" -o /screenguard-server; \
     chmod +x /screenguard-server

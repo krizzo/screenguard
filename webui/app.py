@@ -216,7 +216,7 @@ def require_login(f):
 
 # ── server updates ─────────────────────────────────────────────────────────────
 
-UPDATE_DOCS_URL = "https://github.com/adambie/screenguard/blob/main/docs/install.md#updating-the-server"
+UPDATE_DOCS_URL = "https://github.com/krizzo/screenguard/blob/main/docs/install.md#updating-the-server"
 
 @app.context_processor
 def server_release():

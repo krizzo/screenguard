@@ -32,7 +32,7 @@ use tokio::sync::{mpsc, Mutex};
 
 /// How to pair the agent with another server (or a new address), for log hints.
 pub const RESET_COMMAND: &str = "curl -fsSL \
-    https://github.com/adambie/screenguard/releases/latest/download/install.sh | sudo bash -s -- --reset";
+    https://github.com/krizzo/screenguard/releases/latest/download/install.sh | sudo bash -s -- --reset";
 
 /// Read `--flag value` or `--flag=value` out of the raw args (no clap in this crate).
 fn arg_value<'a>(args: &'a [String], flag: &str) -> Option<&'a str> {
